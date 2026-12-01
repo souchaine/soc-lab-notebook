@@ -106,8 +106,8 @@ Sprint 2, networking II (from 30 Nov): TCP and UDP, ports and DNS in more depth,
 
 ## Privacy check (before every commit and post)
 
-- [ ] No real IP addresses, hostnames or usernames
-- [ ] No passwords, keys or tokens
-- [ ] No school or employer data
-- [ ] Screenshots cropped to what matters
-- [ ] gitleaks passed on commit
+- [x] No real IP addresses, hostnames or usernames
+- [x] No passwords, keys or tokens
+- [x] No school or employer data
+- [x] Screenshots cropped to what matters
+- [x] gitleaks passed on commit
